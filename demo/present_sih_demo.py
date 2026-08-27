@@ -86,8 +86,9 @@ def run_presentation_demo(only_scenario: str = ""):
         for fv in feature_vectors:
             alert = pipeline.process_feature_vector(fv)
             
+            aid = store.save_alert_record(alert, source_ip=fv.src_ip)
+            
             if alert.alert_triggered:
-                aid = store.save_alert_record(alert, source_ip=fv.src_ip)
                 status_str = f"{RED}{BOLD}🚨 ALERT FIRED{RESET}"
                 sev_color = RED if alert.severity in ["CRITICAL", "HIGH"] else YELLOW
                 print(f"    Status:           {status_str}")
