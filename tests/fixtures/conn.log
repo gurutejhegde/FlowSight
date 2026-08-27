@@ -1,0 +1,4 @@
+{"ts":1000.0,"uid":"C1","id.orig_h":"10.0.0.10","id.orig_p":50100,"id.resp_h":"10.0.0.20","id.resp_p":22,"proto":"tcp","duration":0.2,"orig_bytes":90,"resp_bytes":0,"conn_state":"S0"}
+{"ts":1004.0,"uid":"C2","id.orig_h":"10.0.0.10","id.orig_p":50101,"id.resp_h":"10.0.0.20","id.resp_p":80,"proto":"tcp","duration":0.1,"orig_bytes":120,"resp_bytes":400,"conn_state":"SF"}
+{"ts":1009.0,"uid":"C3","id.orig_h":"10.0.0.10","id.orig_p":50102,"id.resp_h":"10.0.0.21","id.resp_p":443,"proto":"tcp","duration":0.2,"orig_bytes":150,"resp_bytes":900,"conn_state":"SF"}
+{"ts":1014.0,"uid":"C4","id.orig_h":"10.0.0.10","id.orig_p":50103,"id.resp_h":"10.0.0.22","id.resp_p":443,"proto":"tcp","duration":0.2,"orig_bytes":170,"resp_bytes":1000,"conn_state":"SF"}

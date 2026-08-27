@@ -1,0 +1,2 @@
+{"ts":1002.0,"uid":"D1","id.orig_h":"10.0.0.10","id.resp_h":"8.8.8.8","query":"api-example.com","qtype_name":"A"}
+{"ts":1007.0,"uid":"D2","id.orig_h":"10.0.0.10","id.resp_h":"8.8.8.8","query":"login-example.com","qtype_name":"A"}

@@ -35,7 +35,8 @@ services:
     build: .
     command: streamlit run dashboard/app.py --server.address=0.0.0.0
     ports:
-      - "8502:8501" # Exposing on 8502 to avoid conflict with previous project
+      - "8501:8501"
+      - "8502:8501"
     volumes:
       - .:/app
     depends_on:

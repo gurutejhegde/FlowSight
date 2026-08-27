@@ -1,0 +1,2 @@
+{"ts":1009.0,"uid":"C3","id.orig_h":"10.0.0.10","id.resp_h":"10.0.0.21","version":"TLSv13","server_name":"example.com","ja4":"t13d1516h2_8daaf6152771_02713d6d"}
+{"ts":1014.0,"uid":"C4","id.orig_h":"10.0.0.10","id.resp_h":"10.0.0.22","version":"TLSv13","server_name":"cdn.example.com","ja4":"t13d1516h2_8daaf6152771_02713d6d"}
