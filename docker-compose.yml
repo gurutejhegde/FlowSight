@@ -1,0 +1,45 @@
+services:
+  redpanda:
+    image: docker.redpanda.com/redpandadata/redpanda:v23.2.1
+    command:
+      - redpanda
+      - start
+      - --smp 1
+      - --memory 1G
+      - --reserve-memory 0M
+      - --overprovisioned
+      - --node-id 0
+      - --kafka-addr internal://0.0.0.0:9092,external://0.0.0.0:19092
+      - --advertise-kafka-addr internal://redpanda:9092,external://localhost:19092
+    ports:
+      - "19092:19092"
+    volumes:
+      - redpanda_data:/var/lib/redpanda/data
+
+  zeek:
+    image: zeek/zeek:6.0.0
+    command: tail -f /dev/null
+    volumes:
+      - .:/app
+    working_dir: /app
+
+  processor:
+    build: .
+    command: python3 -m ingestion.consumer
+    volumes:
+      - .:/app
+    depends_on:
+      - redpanda
+
+  dashboard:
+    build: .
+    command: streamlit run dashboard/app.py --server.address=0.0.0.0
+    ports:
+      - "8502:8501" # Exposing on 8502 to avoid conflict with previous project
+    volumes:
+      - .:/app
+    depends_on:
+      - redpanda
+
+volumes:
+  redpanda_data:

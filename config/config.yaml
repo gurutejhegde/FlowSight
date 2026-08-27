@@ -1,0 +1,14 @@
+kafka:
+  broker: "redpanda:9092"
+  topic: "network-events"
+windowing:
+  length_seconds: 30
+  slide_seconds: 5
+detection:
+  reconnaissance:
+    rule_weight: 0.6
+    anomaly_weight: 0.4
+    thresholds:
+      unique_dst_ports: 50
+      connection_rate: 10
+      short_lived_ratio: 0.8

@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "alert_id": {"type": "string"},
+    "timestamp": {"type": "number"},
+    "flow_id": {"type": "string"},
+    "threat_class": {"type": "string"},
+    "source": {"type": "string"},
+    "destination": {"type": "string"},
+    "protocol": {"type": "string"},
+    "confidence": {"type": "number"},
+    "severity": {"type": "string"},
+    "evidence": {"type": "array"},
+    "detection_method": {"type": "array"},
+    "feature_snapshot": {"type": "object"}
+  },
+  "required": ["alert_id", "timestamp", "threat_class", "source", "confidence", "severity"]
+}

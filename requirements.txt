@@ -1,0 +1,10 @@
+confluent-kafka
+river
+scikit-learn
+datasketch
+duckdb
+streamlit
+pandas
+pydantic
+pyyaml
+scapy
